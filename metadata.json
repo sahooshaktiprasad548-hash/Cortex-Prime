@@ -1,0 +1,8 @@
+{
+  "name": "Cortex Prime AI",
+  "description": "Advanced AI Assistant with Live Voice, Vision, and Reasoning capabilities.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
